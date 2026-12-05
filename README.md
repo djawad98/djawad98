@@ -1,6 +1,6 @@
 # Javad Ghased
 
-**Front-end-focused full-stack developer** · Building for the web since 2019.
+**Frontend Developer · Angular and Svelte** · Building for the web since 2019.
 
 [Portfolio](https://djawadg.ir/) · [Resume / PDF download](https://djawadg.ir/resume/) · [LinkedIn](https://www.linkedin.com/in/javad-ghased/) · [Medium](https://medium.com/@ghased) · [Email](mailto:hi@djawadg.ir)
 
@@ -8,31 +8,31 @@ I build interfaces and the architecture behind them. My work spans Angular-to-Sv
 
 ## Experience
 
-- **Senior Developer · OMPFinex · June 2022–present** — Gradual framework migration, domain boundaries, RxJS state management, and 200+ merge requests reviewed.
-- **Mid-level Developer · Iliasystem · August 2019–February 2022** — Custom build tools and rendering-performance improvements across 20+ personal and enterprise websites.
+- **Frontend Developer · OMPFinex · June 2022–present** — Gradual framework migration, domain boundaries, RxJS state management, and 200+ merge requests reviewed.
+- **Frontend Developer · Iliasystem academy · August 2019–February 2022** — Custom build tools and rendering-performance improvements across 20+ personal and enterprise websites.
 - **Independent work** — Full-stack products, AI-assisted workflows, and accessible interfaces.
 
 ## Selected projects
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **Layered → DDD** | Angular/Nx wallet features with facades, domain rules, DTO mapping, and checked dependency boundaries | [Demo repo](https://github.com/djawad98/angular-layered-to-ddd) · [Architecture reference](https://www.angulararchitects.io/blog/sustainable-angular-architectures-2/) |
-| **Project Manhattan** | Gradual Angular-to-Svelte migration with Single-SPA microfrontends | [Article](https://medium.com/@ghased/project-manhattan-how-we-migrated-from-angular-to-svelte-gradually-f7ccb772a7f6) |
-| **Iconix** | Generate typed Svelte 5 components from SVG files; watch changes and keep exports in sync | [Repo](https://github.com/djawad98/iconix) |
-| **AI SEO agent team** | Claude Agent SDK, MCP tools, Telegram approvals, and audited multi-site workflows | [Article](https://medium.com/@ghased/af54f778539b) |
+| **Layered → DDD** | Angular/Nx wallet features with facades, domain rules, DTO mapping, and checked dependency boundaries | [Demo repo](https://github.com/djawad98/angular-layered-to-ddd) · [Walkthrough](https://djawadg.ir/work/architecture-refactor/#walkthrough) |
+| **Project Manhattan** | Gradual Angular-to-Svelte migration with Single-SPA microfrontends | [Repo](https://github.com/djawad98/medium-sspa) · [Walkthrough](https://djawadg.ir/work/project-manhattan/#walkthrough) |
+| **Iconix** | Generate typed Svelte 5 components from SVG files; watch changes and keep exports in sync | [Repo](https://github.com/djawad98/iconix) · [Walkthrough](https://djawadg.ir/work/iconix/#walkthrough) |
+| **AI SEO agent team** | PostgreSQL jobs and audit records, MySQL-compatible WordPress queries, and Telegram approvals | [Article](https://medium.com/@ghased/seo-agents-with-claude-agent-sdk-telegram-and-wordpress-af54f778539b) |
 | **Hesabman** | Voice and chat for personal accounting, with editable transaction cards | [Live app](https://hesabman.pages.dev/) |
 | **Jettrip** | Conversational hotel discovery with results on an interactive map | [Live app](https://jettrip2.pages.dev/) |
 | **RxJS state management** | A small, framework-agnostic Redux-style store | [Article](https://medium.com/@ghased/you-do-not-need-complex-state-management-use-my-framework-agnostic-version-of-redux-5924730c0c79) |
 
-[Portfolio source](https://github.com/djawad98/resume-pro) — Astro static generation, CSS motion, project case studies, and a styled PDF resume.
+[System One image app](https://github.com/djawad98/system-one-image-app) · [Walkthrough](https://djawadg.ir/work/system-one-image-app/#walkthrough)
 
 ## Tools I use
 
 | Area | Tools |
 | --- | --- |
-| Interfaces | TypeScript, JavaScript, Angular, Svelte, React, Astro, Tailwind CSS |
-| Architecture & quality | Domain-driven design, Nx, RxJS, TDD, Jest, Playwright, Cypress |
-| Backend & delivery | Node.js, PostgreSQL, MySQL, Docker, pnpm, Git |
+| Interfaces | TypeScript, JavaScript, Angular, Svelte, React, Astro, CSS |
+| Architecture & quality | Domain-driven design, Nx, RxJS, Single-SPA |
+| Backend & delivery | Node.js, PostgreSQL, MySQL-compatible SQL, Docker, pnpm |
 | AI & performance | Claude Agent SDK, MCP server development, n8n, SEO, Critical Rendering Path |
 
 ## Try the code
