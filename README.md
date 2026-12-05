@@ -2,7 +2,7 @@
 
 **Frontend-focused full-stack developer | djawadg.ir**
 
-[Portfolio](https://djawadg.ir/) · [Resume / PDF download](https://djawadg.ir/resume/) · [LinkedIn](https://www.linkedin.com/in/javad-ghased/) · [Medium](https://medium.com/@ghased) · [Email](mailto:hi@djawadg.ir)
+[Portfolio](https://djawadg.ir/) · [Resume / PDF download](https://djawadg.ir/resume/frontend-developer/) · [LinkedIn](https://www.linkedin.com/in/javad-ghased/) · [Medium](https://medium.com/@ghased) · [Email](mailto:hi@djawadg.ir)
 
 I build interfaces and the architecture behind them. My work spans Angular-to-Svelte migrations, domain-driven design, reactive state, and AI agents that connect real tools and workflows. I care about predictable code, fast pages, and fewer steps between an idea and a working product.
 
