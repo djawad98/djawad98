@@ -1,6 +1,6 @@
 # Javad Ghased
 
-**Frontend Developer · Angular and Svelte** · Building for the web since 2019.
+**Frontend-focused full-stack developer | djawadg.ir**
 
 [Portfolio](https://djawadg.ir/) · [Resume / PDF download](https://djawadg.ir/resume/) · [LinkedIn](https://www.linkedin.com/in/javad-ghased/) · [Medium](https://medium.com/@ghased) · [Email](mailto:hi@djawadg.ir)
 
