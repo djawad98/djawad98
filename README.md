@@ -1,6 +1,6 @@
 # Hi, I'm Javad
 
-Frontend-focused full-stack developer working with TypeScript, Angular, and Svelte. I help teams migrate live applications incrementally, organize code around business domains, and build tools for repetitive work.
+Frontend-focused full-stack developer working with TypeScript, Angular, and Svelte. I help teams migrate live applications incrementally, organize code around business domains, and build tools for repetitive work. I’m also the founder of [Vertex Idea](https://vertex-idea.ir/), a web, app, and digital marketing studio.
 
 **Selected work**
 
