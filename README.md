@@ -7,10 +7,11 @@ Frontend-focused full-stack developer working with TypeScript, Angular, and Svel
 - **[Project Manhattan](https://github.com/djawad98/medium-sspa)** moved Angular routes to Svelte with Single-SPA while existing routes stayed live. [Walkthrough](https://djawadg.ir/work/project-manhattan/#walkthrough)
 - **[Angular DDD refactor](https://github.com/djawad98/angular-layered-to-ddd)** demonstrates wallet rules, facades, and dependency boundaries in Angular and Nx. [Walkthrough](https://djawadg.ir/work/architecture-refactor/#walkthrough)
 - **[Iconix](https://github.com/djawad98/iconix)** generates typed Svelte 5 components and package exports from SVGs as they change. [Walkthrough](https://djawadg.ir/work/iconix/#walkthrough)
-- **[SEO AI agent team](https://djawadg.ir/work/ai-seo-agent-team/)** coordinates WordPress SEO work with Telegram approvals, PostgreSQL job tracking, and MySQL-compatible backups. [Article](https://medium.com/@ghased/seo-agents-with-claude-agent-sdk-telegram-and-wordpress-af54f778539b)
-- **[Jettrip](https://djawadg.ir/work/jettrip/)** combines hotel search, voice input, and an interactive map. [Live demo](https://jettrip2.pages.dev/)
+- **[OpenCode SEO Draft Agent](https://github.com/djawad98/opencode-seo-drafts)** turns DataForSEO keyword evidence into reviewable WordPress drafts. [Demo and workflow](https://seo-agents.djawadg.ir/) · [Offline evaluations](https://github.com/djawad98/opencode-seo-drafts/tree/main/evals)
+- **[Jettrip](https://github.com/djawad98/jettrip-app)** combines hotel search, voice input, and an interactive map. [Live demo](https://jettrip2.pages.dev/)
+- **[Hesabman](https://github.com/djawad98/hesabman-app)** turns voice input into editable accounting transactions with Actual Budget. [Live demo](https://hesabman.pages.dev/)
 
-**Stack** · TypeScript, Angular, Svelte, React, RxJS, Node.js, PostgreSQL, Docker, Claude Agent SDK, MCP
+**Stack** · TypeScript, Angular, Svelte, React, RxJS, Node.js, OpenCode SDK, DataForSEO, WordPress REST API, LLM evaluation
 
 <details>
 <summary>Run the Angular wallet demo</summary>
